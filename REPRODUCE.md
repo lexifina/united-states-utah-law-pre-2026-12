@@ -76,5 +76,5 @@ The paths used (`/xcode/`, `/documents/`, `/codeArchives.jsp`) are allowed.
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
-Every word comes from the Legislature's archive PDFs and XML; every date from the code itself, the Laws of Utah or the
-archive dates. The work has not been reviewed line by line by a lawyer.
+Every word comes from the Legislature's archive PDFs and XML; every date from the code itself, the Laws of Utah or the archive dates. The work
+has not been reviewed line by line by a lawyer.
